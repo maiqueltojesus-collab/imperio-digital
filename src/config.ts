@@ -14,5 +14,5 @@ export const CONFIG = {
   // Enquanto estiver vazio, o botão fica desactivado depois de a promoção expirar (nunca cobra o preço errado).
   normalCheckoutUrl: "",
   videoId: "0je1eyiFOOM",
-  images: { cover: "/cover.png", author: "/author.jpg" },
+  images: { cover: "/cover.png", author: "/autor.png" },
 } as const;
