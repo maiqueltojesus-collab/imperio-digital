@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-navy text-slate-200 font-sans antialiased;
+ background-image:radial-gradient(900px 500px at 80% -10%,rgba(212,175,55,.14),transparent),radial-gradient(700px 500px at -10% 30%,rgba(30,64,175,.25),transparent),linear-gradient(#050b1a,#02050d);background-attachment:fixed}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-7 py-4 font-display font-bold text-navy transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-goldl;
+ background:linear-gradient(135deg,#f1d57a,#d4af37 55%,#b8901f);box-shadow:0 8px 30px rgba(212,175,55,.3)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(212,175,55,.5)}
+.card{@apply rounded-2xl border border-gold/20 bg-white/[.03] p-6 backdrop-blur}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-in>*{animation:rise .8s both}.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
